@@ -12,5 +12,6 @@ Esta sección recoge algunos artefactos clave para el cumplimiento GxP.
    STPD.rst
    reporte_pruebas.rst
    resumen_validacion.rst
+   plan_monitoreo.rst
 
   
