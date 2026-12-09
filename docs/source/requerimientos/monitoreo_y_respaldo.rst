@@ -4,7 +4,7 @@ Arquitectura de monitoreo
 
 :author: Jonatan Ahumada Fernández
 :contact: box@jade.lat
-:date: primera versión 2026-12-07, último build el |date|
+:date: primera versión 2026-12-07
 
 Este documento describe la arquitectura técnica que permite recopilar,
 procesar, almacenar y consultar información sobre el comportamiento
