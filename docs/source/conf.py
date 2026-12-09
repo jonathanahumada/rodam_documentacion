@@ -18,11 +18,11 @@
 # -- Project information -----------------------------------------------------
 
 project = 'Rodam WebLab'
-copyright = '2025, Jonatan Ahumada Fernández'
+copyright = '2026, Jonatan Ahumada Fernández'
 author = 'Jonatan Ahumada Fernández'
 
 # The full version, including alpha/beta/rc tags
-release = '2025-06-03'
+release = '2026.12.09+docs'
 
 
 # -- General configuration ---------------------------------------------------
